@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - enemigos
+  - Nubes
+  - paneles
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Fondo
+    uniqueID: 1821655663
+    locked: 0
+  - name: nubes
+    uniqueID: 128696617
+    locked: 0
+  - name: enemigos
+    uniqueID: 3195846973
+    locked: 0
+  - name: jugador
+    uniqueID: 1972053989
+    locked: 0
+  - name: paneles
+    uniqueID: 1190927457
+    locked: 0
+  - name: vidas
+    uniqueID: 2766224383
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
