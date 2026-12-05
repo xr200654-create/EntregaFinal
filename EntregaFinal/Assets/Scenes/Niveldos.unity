@@ -1733,7 +1733,7 @@ MonoBehaviour:
   - {fileID: 8233127692065505441, guid: fd3831f50b9e6784eb4655873b5eee42, type: 3}
   tiempoInicio: 0.5
   tiempoEntreSpawns: 2.5
-  velocidadFila: 2
+  velocidadFila: 2.5
 --- !u!1 &1526254669
 GameObject:
   m_ObjectHideFlags: 0
