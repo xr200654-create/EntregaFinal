@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class spawner : MonoBehaviour
 {
-    public GameObject[] prefabs; // Arrastra aquí los enemigos o nubes de esta fila
-    public float tiempoInicio = 0.5f; // Cuándo sale el primero
-    public float tiempoEntreSpawns = 2.5f; // Cada cuántos segundos se repite
-    public float velocidadFila = 3f; // Negativo para ir a la izquierda
+    public GameObject[] prefabs; 
+    public float tiempoInicio = 0.5f; 
+    public float tiempoEntreSpawns = 2.5f; 
+    public float velocidadFila = 3f; 
 
     void Start()
     {

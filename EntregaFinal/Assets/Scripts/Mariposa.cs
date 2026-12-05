@@ -1,14 +1,14 @@
 using UnityEngine;
-using UnityEngine.SceneManagement; // Necesario para cambiar de escena
+using UnityEngine.SceneManagement;
 
 public class MovimientoMariposa : MonoBehaviour
 {
-    public Transform[] filas; // Fila0 hasta fila8
-    public GameObject[] iconosVidas; // Tus 4 mariposas del panel izquierdo
-    public GameObject[] mariposasCuevas; // Arrastra aquí win, win2, win3 y win4
+    public Transform[] filas; 
+    public GameObject[] iconosVidas; 
+    public GameObject[] mariposasCuevas; 
 
-    public string nombreEscenaGanar = "Ganaste"; // Escribe el nombre exacto de tu escena de ganar
-    public string nombreEscenaPerder = "GameOver"; // Escribe el nombre exacto de tu escena de perder
+    public string nombreEscenaGanar = "Ganaste";
+    public string nombreEscenaPerder = "GameOver";
 
     public float pasoHorizontal = 1f;
     public float limiteX = 6f;
@@ -22,7 +22,7 @@ public class MovimientoMariposa : MonoBehaviour
     {
         vidas = iconosVidas.Length;
 
-        // Apaga las 4 mariposas de las cuevas al iniciar el juego
+       
         for (int i = 0; i < mariposasCuevas.Length; i++)
         {
             mariposasCuevas[i].SetActive(false);
@@ -76,7 +76,7 @@ public class MovimientoMariposa : MonoBehaviour
             filaActual++;
             transform.position = new Vector3(transform.position.x, filas[filaActual].position.y, transform.position.z);
 
-            // Si llegó a la fila 8 (la meta de las cuevas)
+           
             if (filaActual == 8)
             {
                 LlegarACueva();
@@ -107,7 +107,7 @@ public class MovimientoMariposa : MonoBehaviour
         RevisarSiHayNube();
     }
 
-    // Nuevo: Enciende una mariposa en las cuevas y verifica si ya ganaste
+    
     void LlegarACueva()
     {
         if (cuevasCompletadas < mariposasCuevas.Length)
@@ -116,14 +116,14 @@ public class MovimientoMariposa : MonoBehaviour
             cuevasCompletadas++;
         }
 
-        // Si ya llenaste las 4 cuevas, cambia a la escena de Ganaste
+       
         if (cuevasCompletadas >= mariposasCuevas.Length)
         {
             SceneManager.LoadScene(nombreEscenaGanar);
         }
         else
         {
-            // Regresa al jugador abajo para llevar a la siguiente mariposa
+            
             RegresarAlInicio();
         }
     }
@@ -155,7 +155,7 @@ public class MovimientoMariposa : MonoBehaviour
             iconosVidas[vidas].SetActive(false);
         }
 
-        // Si se acabaron las 4 vidas, cambia a la escena de Game Over
+        
         if (vidas <= 0)
         {
             SceneManager.LoadScene(nombreEscenaPerder);

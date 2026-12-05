@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class Movimiento : MonoBehaviour
 {
-    public float velocidad = 3f; // Positivo = derecha, Negativo = izquierda
-    public float tiempoDeVida = 15f; // Segundos antes de destruirse solo
+    public float velocidad = 3f; 
+    public float tiempoDeVida = 15f;
 
     void Start()
     {

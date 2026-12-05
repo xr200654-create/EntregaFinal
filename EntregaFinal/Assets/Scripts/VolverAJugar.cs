@@ -16,7 +16,12 @@ public class VolverAJugar : MonoBehaviour
     public void SalirDelJuego()
     {
         Application.Quit();
-        Debug.Log("Saliendo del juego..."); // Para comprobar en Unity que funciona
+        Debug.Log("Saliendo del juego..."); 
+    }
+
+    public void Historia()
+    {
+        SceneManager.LoadScene("Visual Novel");
     }
 
     public void SiguienteNivel()

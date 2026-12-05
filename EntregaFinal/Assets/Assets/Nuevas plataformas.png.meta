@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 5e823aca707ba1343b704c5645508648
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2911485665143727730
+    second: Nuevas plataformas_0
+  - first:
+      213: 7864496163668680282
+    second: Nuevas plataformas_1
+  - first:
+      213: -5377484397453689891
+    second: Nuevas plataformas_2
+  - first:
+      213: 3245128672226362351
+    second: Nuevas plataformas_3
+  - first:
+      213: 8229633349277313996
+    second: Nuevas plataformas_4
+  - first:
+      213: 6977777709981201273
+    second: Nuevas plataformas_5
+  - first:
+      213: -3034471057406401300
+    second: Nuevas plataformas_6
+  - first:
+      213: 25836765792869653
+    second: Nuevas plataformas_7
+  - first:
+      213: -7380379699201727443
+    second: Nuevas plataformas_8
+  - first:
+      213: -1953136766727261922
+    second: Nuevas plataformas_9
+  - first:
+      213: -1757662064340751969
+    second: Nuevas plataformas_10
+  - first:
+      213: -2062582019322613121
+    second: Nuevas plataformas_11
+  - first:
+      213: 8737942684581533091
+    second: Nuevas plataformas_12
+  - first:
+      213: 750001626815192805
+    second: Nuevas plataformas_13
+  - first:
+      213: -6448296896045812188
+    second: Nuevas plataformas_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nuevas plataformas_0
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1533
+        width: 791
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276a88769cca76820800000000000000
+      internalID: 2911485665143727730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_1
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1504
+        width: 850
+        height: 667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ed4ecc79d442d60800000000000000
+      internalID: 7864496163668680282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_2
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1512
+        width: 1113
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb31908e665f55b0800000000000000
+      internalID: -5377484397453689891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_3
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 174
+        width: 760
+        height: 1053
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3cc7e7553090d20800000000000000
+      internalID: 3245128672226362351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_4
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 174
+        width: 776
+        height: 1053
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbe16fbde7853270800000000000000
+      internalID: 8229633349277313996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_5
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 1212
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973711d7bdb06d060800000000000000
+      internalID: 6977777709981201273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_6
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1023
+        width: 153
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4661e86a463e5d0800000000000000
+      internalID: -3034471057406401300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_7
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1096
+        width: 111
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d9a3fc66acb5000800000000000000
+      internalID: 25836765792869653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_8
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1130
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24a39934cf939990800000000000000
+      internalID: -7380379699201727443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_9
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1112
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e117775757015e4e0800000000000000
+      internalID: -1953136766727261922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_10
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1033
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f992acb3aa78b97e0800000000000000
+      internalID: -1757662064340751969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 174
+        width: 700
+        height: 954
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72fa2ad49c3063e0800000000000000
+      internalID: -2062582019322613121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_12
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 973
+        width: 61
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a594367398634970800000000000000
+      internalID: 8737942684581533091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_13
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 827
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eed843818a886a00800000000000000
+      internalID: 750001626815192805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuevas plataformas_14
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 917
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4267fe8332c0386a0800000000000000
+      internalID: -6448296896045812188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nuevas plataformas_0: 2911485665143727730
+      Nuevas plataformas_1: 7864496163668680282
+      Nuevas plataformas_10: -1757662064340751969
+      Nuevas plataformas_11: -2062582019322613121
+      Nuevas plataformas_12: 8737942684581533091
+      Nuevas plataformas_13: 750001626815192805
+      Nuevas plataformas_14: -6448296896045812188
+      Nuevas plataformas_2: -5377484397453689891
+      Nuevas plataformas_3: 3245128672226362351
+      Nuevas plataformas_4: 8229633349277313996
+      Nuevas plataformas_5: 6977777709981201273
+      Nuevas plataformas_6: -3034471057406401300
+      Nuevas plataformas_7: 25836765792869653
+      Nuevas plataformas_8: -7380379699201727443
+      Nuevas plataformas_9: -1953136766727261922
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
