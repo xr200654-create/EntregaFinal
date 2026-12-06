@@ -754,7 +754,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
-  m_TargetEye: 0
+  m_TargetEye: 3
   m_HDR: 1
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
@@ -1231,7 +1231,7 @@ MonoBehaviour:
   - {fileID: 208440917}
   - {fileID: 676373894}
   - {fileID: 465106524}
-  nombreEscenaGanar: Ganaste
+  nombreEscenaGanar: Ganstedef
   nombreEscenaPerder: GameOver
   pasoHorizontal: 1
   limiteX: 4

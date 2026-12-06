@@ -6,22 +6,25 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Juego.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/Scenes/GameOver.unity
-    guid: 730220f66490b3845b1988083478b5c5
-  - enabled: 1
     path: Assets/Scenes/Menu.unity
     guid: ec2fa8f44babc764282d405c5fabf5ba
+  - enabled: 1
+    path: Assets/Scenes/Juego.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Ganaste.unity
     guid: 7dab0cb2b3593c144a23db0caec5e983
   - enabled: 1
+    path: Assets/Scenes/Visual novel.unity
+    guid: 2b0cbeaf09919074896d3489d11b37f4
+  - enabled: 1
     path: Assets/Scenes/Niveldos.unity
     guid: ac019ed0e993e0343a62f063dfb1ecda
   - enabled: 1
-    path: Assets/Scenes/Visual novel.unity
-    guid: 2b0cbeaf09919074896d3489d11b37f4
+    path: Assets/Scenes/Ganstedef.unity
+    guid: 321e332da9986e242a1c59b71d621741
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 730220f66490b3845b1988083478b5c5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
